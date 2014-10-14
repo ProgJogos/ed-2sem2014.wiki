@@ -8,6 +8,8 @@ Para organizar o trabalho, é necessário planejamento e método, o que também 
 
 ### Desenvolvimento ágil
 
+> A maioria dos métodos ágeis tenta minimizar o risco pelo desenvolvimento do software em curtos períodos, chamados de iteração, os quais gastam tipicamente menos de uma semana a até quatro. Cada iteração é como um projeto de software em miniatura de seu próprio, e inclui todas as tarefas necessárias para implantar o mini-incremento da nova funcionalidade: planejamento, análise de requisitos, projeto, codificação, teste e documentação. Enquanto em um processo convencional, cada iteração não está necessariamente focada em adicionar um novo conjunto significativo de funcionalidades, um projecto de software ágil busca a capacidade de implantar uma nova versão do software ao fim de cada iteração, etapa a qual a equipe responsável reavalia as prioridades do projecto.
+
 Para metodologias de desenvolvimento ágil, existem algumas prioridades, listadas abaixo:
 
 > **Indivíduos e interações** mais que processos e ferramentas
@@ -83,6 +85,7 @@ A transparência e boa comunicação são fundamentais. Para facilitar isso, é 
 
 ## Saiba mais
 
++ Artigo: [Desenvolvimento ágil](http://pt.wikipedia.org/wiki/Desenvolvimento_%C3%A1gil_de_software)
 + Artigo: [Scrum (EN)](http://en.wikipedia.org/wiki/Scrum_(software_development))
 + Artigo: [Mural de Scrum (EN)](http://www.mountaingoatsoftware.com/agile/scrum/task-boards)
 + Ferramenta: [Trello](http://trello.com)
