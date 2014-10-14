@@ -46,7 +46,7 @@ Para usar um projeto da Unity com o GitHub são necessários alguns passos:
 !**.meta
 ```
 
-## Referências
+## Saiba mais
 
 + Link: Download do [GitHub for Windows](https://windows.github.com/)
 + Link: [GitHub](https://github.com/)
