@@ -3,8 +3,10 @@ Este repositório é um conjunto de textos e links sobre a programação e desen
 ---
 ### Aulas
 
-#### [[A03 Revisão de programação]]
+#### [[A07 Comandos]]
 
++ [[A06 Listas]]
++ [[A03 Revisão de programação]]
 + [[A02 Gerenciamento de projetos e SCRUM]]
 + [[A01 Versionamento e GitHub]]
 
