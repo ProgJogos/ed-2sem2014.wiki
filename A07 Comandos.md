@@ -19,7 +19,7 @@ Queeê? Reificar significar tornar algo não-concreto em concreto: basicamente, 
 Um exemplo clássico é a configuração de inputs. O objetivo de usar esse padrão nesse caso é desvincular o código que detecta inputs (teclas e botões apertados) da implementação de lógicas e sua execução. Para aplicar o pattern nesse caso, criamos uma classe-base `Comando` e depois herdamos todos os outros comandos a partir dessa classe.
 
 ```c#
-public class Comando
+public abstract class Comando
 {
   public Comando () {}
   
