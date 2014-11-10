@@ -1,4 +1,4 @@
-Nesta aula, vamos discutir e praticar um primeiro tipo de padrão de projeto, ou **pattern**,  da disciplina: comandos.
+Nesta aula, vamos discutir e praticar um primeiro tipo de padrão de projeto, ou **pattern**,  da disciplina: *comandos*.
 
 ### O que são padrões de projetos (*patterns*)?
 
@@ -64,3 +64,10 @@ public void Update ()
 ``` 
 
 Qual a utilidade de criar essa camada intermediária? Flexibilidade. Com essa separação entre as classes, podemos criar novas relações. Podemos alterar o que cada botão faz em momentos diferentes do jogo sem alterar a lógica básica de como tratamos inputs, por exemplo. Também fica bastante mais fácil armazenar, comunicar e manipular ações, o que nos permite criar sistemas como: turnos, saves e fazer-desfazer.
+
+## Saiba mais
+
++ [Padrões de projeto de software](http://pt.wikipedia.org/wiki/Padr%C3%A3o_de_projeto_de_software)
++ [Comandos (PT-BR)](http://pt.wikipedia.org/wiki/Command)
++ [Comandos (EN)](http://gameprogrammingpatterns.com/command.html)
++ [Comandos em jogos](http://abrindoojogo.com.br/padroes-de-projeto-em-games-%E2%80%93-command)
