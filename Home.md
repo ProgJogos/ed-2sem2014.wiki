@@ -1,10 +1,16 @@
 Este repositório é um conjunto de textos e links sobre a programação e desenvolvimento de jogos usando a ferramenta Unity e C#. O material aqui reunido está em constante manutenção e expansão.
 
 ---
+### Avaliações
+
+#### [[NAC 01]] Entrega: 23/11 
+
+---
 ### Aulas
 
-#### Estruturas de dados: [[A08 Dicionários]]
+#### Patterns: [[A09 Observadores]]
 
++ Estruturas de dados: [[A08 Dicionários]]
 + Patterns: [[A07 Comandos]]
 + Estruturas de dados: [[A06 Listas]]
 + [[A03 Revisão de programação]]
