@@ -8,7 +8,7 @@ Os exercícios abaixo devem ser feitos em `C#`, de forma que sejam executados co
 
 #### Prazo para entrega
 
-Domingo, dia 23/11, às 18h00.
+Terça-feira, dia 25/11, às 18h00.
 
 ---
 
