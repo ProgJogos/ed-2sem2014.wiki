@@ -3,7 +3,7 @@ Este repositório é um conjunto de textos e links sobre a programação e desen
 ---
 ### Avaliações
 
-#### [[NAC 01]] - Entrega: 23/11 
+#### [[NAC 01]] - Entrega: 25/11 
 
 ---
 ### Aulas
