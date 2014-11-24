@@ -33,9 +33,15 @@ var baratos = inventario
     .Select (item => item.nome);
 ```
 
+### Quando vale a pena usar Linq?
+
+Basicamente, quando você tiver grandes conjuntos de dados que precisam ser manipulados e acessados com requisitos diferentes. Se for fazer sempre o mesmo tipo de busca ou se não tem tantos dados, a flexibilidade do Linq torna-se supérflua e valeria mais a pena investir em outras implementações mais rápidas. Afinal, se o Linq traz flexibilidade para o acesso a informações, isso tem seu custo em performance: não é recomendado usar Linq em jogos (ou trechos de código) em que performance seja crítica.
+
 ## Saiba mais
 
 + Docs: [LINQ](http://msdn.microsoft.com/pt-br/library/bb397926.aspx)
 + Tutorial: [LINQ passo-a-passo](http://msdn.microsoft.com/pt-br/library/bb397900.aspx)
 + Docs: [Exemplos de LINQ (EN)](http://code.msdn.microsoft.com/101-LINQ-Samples-3fb9811b)
++ Docs: [Sintaxe de consulta e de método](http://msdn.microsoft.com/pt-br/library/bb397947.aspx)
++ Docs: [Tipos de retorno em consultas Linq](http://msdn.microsoft.com/pt-br/library/bb397924.aspx)
 
