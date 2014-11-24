@@ -8,8 +8,9 @@ Este repositório é um conjunto de textos e links sobre a programação e desen
 ---
 ### Aulas
 
-#### Patterns: [[A09 Observadores]]
+#### Estruturas de dados: [[A11 LINQ]]
 
++ Patterns: [[A09 Observadores]]
 + Estruturas de dados: [[A08 Dicionários]]
 + Patterns: [[A07 Comandos]]
 + Estruturas de dados: [[A06 Listas]]
