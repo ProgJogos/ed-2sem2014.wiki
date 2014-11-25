@@ -40,6 +40,7 @@ Basicamente, quando você tiver grandes conjuntos de dados que precisam ser mani
 ## Saiba mais
 
 + Docs: [LINQ](http://msdn.microsoft.com/pt-br/library/bb397926.aspx)
++ Docs: [Operações LINQ](http://msdn.microsoft.com/pt-br/library/bb397927.aspx)
 + Tutorial: [LINQ passo-a-passo](http://msdn.microsoft.com/pt-br/library/bb397900.aspx)
 + Docs: [Exemplos de LINQ (EN)](http://code.msdn.microsoft.com/101-LINQ-Samples-3fb9811b)
 + Docs: [Sintaxe de consulta e de método](http://msdn.microsoft.com/pt-br/library/bb397947.aspx)
