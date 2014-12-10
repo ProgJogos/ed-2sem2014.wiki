@@ -10,9 +10,6 @@ Criar um diagrama com uma descrição dos principais objetos e classes que comp�
 
 #### Entregas
 
-Deve ser entregue por email (profenric.llagostera@fiap.com.br) um arquivo **.pdf** com o nome *NAC03_LetraDoGrupo.pdf* (ex. *NAC03_Grupo1.pdf*). Dentro do arquivo deve constar as respostas e os nomes de todos os integrantes. Os prazos para entrega estão listados abaixo:
-
-- Turma A : Terça, dia 09/12.
-- Turma B : Quinta, dia 11/12.
+Deve ser entregue por email (profenric.llagostera@fiap.com.br) um arquivo **.pdf** com o nome *NAC03_LetraDoGrupo.pdf* (ex. *NAC03_Grupo1.pdf*). Dentro do arquivo deve constar as respostas e os nomes de todos os integrantes. Os prazos é quarta, dia 10/12, 18h.
 
 
