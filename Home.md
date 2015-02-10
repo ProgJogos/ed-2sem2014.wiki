@@ -1,6 +1,12 @@
 Este repositório é um conjunto de textos e links sobre a programação e desenvolvimento de jogos usando a ferramenta Unity e C#. O material aqui reunido está em constante manutenção e expansão.
 
 ---
+
+### Projeto Integrador
+
+#### [Planilha para SCRUM](https://docs.google.com/spreadsheets/d/1ImXEW40JC0LGE5-RYNj-w_QRgGU5RIoUWqkTUS8pFDg/edit?usp=sharing)
+
+---
 ### Avaliações
 
 #### [[NAC 01]] - Entrega: 25/11 
