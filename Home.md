@@ -6,7 +6,7 @@ Este repositório é um conjunto de textos e links sobre a programação e desen
 
 #### [Planilha-exemplo para SCRUM](https://docs.google.com/spreadsheets/d/1ImXEW40JC0LGE5-RYNj-w_QRgGU5RIoUWqkTUS8pFDg/edit?usp=sharing)
 
-#### [[NAC 02]] - Planejamento do Projeto Integrador
+#### [[NAC 03]] - Planejamento do Projeto Integrador
 
 ---
 ### Avaliações
